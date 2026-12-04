@@ -62,13 +62,28 @@ Implementation Details (sub-task-3 and sub-task-4):
 
 Results(sub-task-6)Answers to the Questions:
 
+**Question #1:**
+Top 5 States with most recipients
+State
+Texas             682628.0
+Florida           538014.0
+California        502173.0
+North Carolina    286763.0
+Virginia          275063.0
+<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/abe5b54d-8fe9-485e-ab2b-6c88da808cd1" />
+
+**Question #2:**
+
+**Question #3:**
+
+The state with the most US disability compensation recipients is: Texas
+
 Just have the title as a placeholder to be populated later
 
 Conclusions(sub-task-7):
 
-**Question #1:** The predicted result for the state with the most # of state recipients for VA disability benefits and compared to our code we got the same result. Our expected result was Texas, which had a total number of recipients of 68268. With the coded graph, we were able to see the entirety of states and their number of recipients.
+**Question #1:** The predicted result for the state with the most # of state recipients for VA disability benefits and compared to our code we got the same result. Our expected result was Texas, which had a total number of recipients of 68268. With the coded graph, we were able to see the entirety of states and their number of recipients. A clear trend can not be found between the states as to why they have that amount of recipients in each state. In order to find a relationship or trend between the recipients and states would likely be creating a ratio between recipient numbers and state total population.
 
-<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/abe5b54d-8fe9-485e-ab2b-6c88da808cd1" />
 
 **Question #2:** 
 
