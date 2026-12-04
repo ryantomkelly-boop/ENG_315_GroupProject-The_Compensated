@@ -63,8 +63,7 @@ Implementation Details (sub-task-3 and sub-task-4):
 Results(sub-task-6)Answers to the Questions:
 
 **Question #1:**
-Top 5 States with most recipients
-State: Texas             682628.0, Florida           538014.0, California        502173.0
+Top 5 States with most recipients: Texas             682628.0, Florida           538014.0, California        502173.0
 North Carolina    286763.0, Virginia          275063.0
 The state with the most US disability compensation recipients is: Texas
 
