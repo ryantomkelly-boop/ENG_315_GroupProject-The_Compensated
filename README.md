@@ -28,7 +28,7 @@ Implementation Details (sub-task-3 and sub-task-4):
 
 **Method:** The task required to complete the question is to make a code that can process the columns containing the number of recipients within each country and then summarize the total numbers between countries within a designated state. This process requires using pandas, which will allow the exported csv file’s column values to be read. Within this csv file, there are U.S territories which should not be accounted for, this is included in a different column comparatively to state/counties but should not be inputted in. For the correctly interpreted value, there is a column in the csv file labeled, “Total: Disability Compensation Recipients”, this shows the total value of recipients within a county. This must be expanded and summed together in groups of respected states. We must also additionally acquire counties There is a group row containing each state, their counties, and total population. These values can than be used for the derived values we want to create a relationship county number and recipient number for states. On top of that we can change the code to properly show graphs of our desired outcomes
 
-**Test:** Creating a sorted list in ascending order of total number of disability recipients, and revealing the state with the highest value
+**Test:** Creating a relationship value between total number of recipients vs county and to find the state with the highest total recipient and their respective county with the largest percent of recipients
 
 - **Pandas:** Allows for code to read data points derived from columns/ rows and linear regression
   
