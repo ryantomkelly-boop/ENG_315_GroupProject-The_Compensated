@@ -79,11 +79,15 @@ Implementation Details (sub-task-3 and sub-task-4):
 Results(sub-task-6)Answers to the Questions:
 
 **Question #1:**
-Top 5 States with most recipients: Texas             682628.0, Florida           538014.0, California        502173.0
-North Carolina    286763.0, Virginia          275063.0
+Top 10 States with most recipients: Texas 682628.0, Florida 538014.0, California  502173.0
+North Carolina 286763.0, Virginia 275063.0, Georgia 273766, Ohio 191332, Washington 173242, Pennsylvania 171698, Tennessee 168911 
 The state with the most US disability compensation recipients is: Texas
+<img width="1191" height="613" alt="image" src="https://github.com/user-attachments/assets/c59a8071-0f43-4ef5-b49c-605468ac42dc" />
 
-<img width="800" height="400" alt="image" src="https://github.com/user-attachments/assets/abe5b54d-8fe9-485e-ab2b-6c88da808cd1" />
+
+Correlation between total recipients and counties: Raw values r= 0.3698, p=2.80733-6, r^2 values r2 = 0.3558, p = 4.849e-6, slope=.59
+<img width="1297" height="591" alt="image" src="https://github.com/user-attachments/assets/af8586e3-30dd-443a-8cdd-845bb68e813a" />
+
 
 **Question #2:**
 
