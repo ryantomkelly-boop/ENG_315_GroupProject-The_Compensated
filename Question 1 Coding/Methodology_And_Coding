@@ -1,0 +1,118 @@
+# New Question: How does the number of counties affect state recipient numbers?
+# Is there a correlation between total recipient numbers and county number?
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+from scipy import stats
+
+
+from pathlib import Path
+
+here = Path(__file__).parent
+CSV_Path = None
+
+# Search the script's folder, its parent folder (including subfolders), then Downloads
+for folder in [here, here.parent, Path.home() / 'Downloads']:
+    found = list(folder.rglob('export*.csv'))
+    if found:
+        CSV_Path = found[0]
+        break
+
+if CSV_Path is None:
+    raise SystemExit('No export*.csv found. Check that the CSV was extracted from the zip.')
+
+print('Using:', CSV_Path)
+
+
+print('Using:', CSV_Path)
+Total_Recipients_Col = 'Total: Disability Compensation Recipients'
+
+df = pd.read_csv(CSV_Path, dtype=str)
+df.columns = df.columns.str.strip()
+
+df[Total_Recipients_Col] = pd.to_numeric(
+    df[Total_Recipients_Col].str.replace(',', '', regex=False),
+    errors='coerce'
+)
+
+not_states = [
+    'Puerto Rico', 'Guam', 'Virgin Islands', 'American Samoa',
+    'Northern Mariana Islands', 'US Territories (excluding Puerto Rico)',
+    'Unknown', 'Other Foreign Countries',
+    'District Of Columbia',   # DC is not a state and has only one county, which skews the correlation
+]
+df = df[~df['State'].isin(not_states)]
+
+county_counts = df.groupby('State').size()
+df = df.dropna(subset=[Total_Recipients_Col])
+
+
+def summarize(group):
+    counts = group[Total_Recipients_Col].sort_values(ascending=False)
+    total_recipients = counts.sum()
+    return pd.Series({
+        'Total Recipients': total_recipients,
+        'Counties': len(counts),
+        'Largest County': counts.max(),
+        'Largest County Name': group.loc[counts.idxmax(), 'County Name'],
+    })
+
+st = df.groupby('State').apply(summarize)
+st['Counties'] = county_counts
+st = st.sort_values(by='Total Recipients', ascending=False)
+
+
+lin = stats.linregress(st['Counties'], st['Total Recipients'])
+logfit = stats.linregress(np.log10(st['Counties']), np.log10(st['Total Recipients']))
+
+print("R-squared, total recipients vs. number of counties")
+print(f"  Raw values : R2 = {lin.rvalue**2:.4f}  (p = {lin.pvalue:.4g})")
+print(f"  Log10 values: R2 = {logfit.rvalue**2:.4f}  (p = {logfit.pvalue:.4g}, slope = {logfit.slope:.2f})")
+
+fig1, axes = plt.subplots(1, 2, figsize=(13, 6))
+
+axes[0].scatter(st['Counties'], st['Total Recipients'])
+axes[0].set_title('Total Recipients vs. Number of Counties (Raw Values)', fontsize=14)
+axes[1].scatter(st['Counties'], st['Total Recipients'])
+xs = np.logspace(np.log10(st['Counties'].min()), np.log10(st['Counties'].max()), 100)
+ys = 10**(logfit.intercept + logfit.slope * np.log10(xs))
+axes[1].plot(xs, ys, color='red', label=f'Log10 Trend line: R\u00b2 = {logfit.rvalue**2:.2f}')
+axes[1].set_xscale('log')
+axes[1].set_yscale('log')
+axes[1].legend()
+axes[1].set_title('Total Recipients vs. Number of Counties (Log10 Values)', fontsize=14)
+axes[1].set_xlabel('Number of Counties', fontsize=12)
+axes[1].set_ylabel('Total Recipients', fontsize=12)
+fig1.suptitle('Correlation Between Total Recipients and Number of Counties', fontsize=16)
+plt.tight_layout()
+
+top_n=10
+top=st.nlargest(top_n, 'Total Recipients').copy()  
+top['Share %'] = top['Largest County'] / top['Total Recipients'] * 100
+top['Share of Total %'] = top['Largest County'] / st['Total Recipients'].sum() * 100
+top['Share of US Total %'] = top['Total Recipients'] / st['Total Recipients'].sum() * 100
+
+print(f"\nTop {top_n} states by total recipients:")
+print(top[['Total Recipients', 'Counties', 'Largest County', 'Largest County Name', 'Share %']].round(1).to_string(index=True, header=True))
+
+top = top.sort_values(by='Total Recipients', ascending=True)
+ylabels = [f"{state}\n{int(row['Counties'])} counties" for state, row in top.iterrows()]
+rest = top['Total Recipients'] - top['Largest County']
+
+fig2, ax = plt.subplots(figsize=(12, 6))
+ax.barh(ylabels, top['Largest County'], color='tab:orange', label='Largest County')
+ax.barh(ylabels, rest, left=top['Largest County'], color='skyblue', label='All other counties', )
+for i, (state, row) in enumerate(top.iterrows()):
+    ax.text(row['Total Recipients'] * 1.01, i,
+                f"{row['Largest County Name']}: {row['Share %']:.0f}% of state",
+                va='center', fontsize=9)    
+
+ax.set_xlim(0, top['Total Recipients'].max() * 1.4) 
+ax.legend(loc='upper right', fontsize=10)
+ax.set_xlabel('Total Recipients', fontsize=12)
+ax.set_title(f'Top {top_n} States by Total Recipients')
+plt.tight_layout()
+plt.show()
+
+
