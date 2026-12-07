@@ -24,21 +24,37 @@ Implementation Details (sub-task-3 and sub-task-4):
 
 ### Ryan: State with highest total disability compensation recipients
 
-**Question:** Which state has the most US disability compensation recipients? 
+**Question:** how stage recipient count and total recipient count play a factor in distribution of VA benefits as well as the top 10 state with % of largest county to total state recipients
 
-**Method:** The task required to complete the question is to make a code that can process the columns containing the number of recipients within each country and then summarize the total numbers between countries within a designated state. This process requires using pandas, which will allow the exported csv file’s column values to be read. Within this csv file, there are U.S territories which should not be accounted for, this is included in a different column comparatively to state/counties but should not be inputted in. For the correctly interpreted value, there is a column in the csv file labeled, “Total: Disability Compensation Recipients”, this shows the total value of recipients within a county. This must be expanded and summed together in groups of respected states. There is a group row containing each state, by grouping together the states and summing their combined county values, we will arrive at each state’s total disability compensation recipients. From this point on, we can take the total raw count of each state and have the code display the highest valued state in terms of total recipients.
+**Method:** The task required to complete the question is to make a code that can process the columns containing the number of recipients within each country and then summarize the total numbers between countries within a designated state. This process requires using pandas, which will allow the exported csv file’s column values to be read. Within this csv file, there are U.S territories which should not be accounted for, this is included in a different column comparatively to state/counties but should not be inputted in. For the correctly interpreted value, there is a column in the csv file labeled, “Total: Disability Compensation Recipients”, this shows the total value of recipients within a county. This must be expanded and summed together in groups of respected states. We must also additionally acquire counties There is a group row containing each state, their counties, and total population. These values can than be used for the derived values we want to create a relationship county number and recipient number for states. On top of that we can change the code to properly show graphs of our desired outcomes
 
 **Test:** Creating a sorted list in ascending order of total number of disability recipients, and revealing the state with the highest value
 
-- **Pandas:** Allows for code to read data points derived from columns/ rows
+- **Pandas:** Allows for code to read data points derived from columns/ rows and linear regression
   
-- **Column selection:** Selecting Total: Disability Compensation Recipients to derive total number of disability recipients in each county
+- **Column selection:**
+- Selecting Total: Disability Compensation Recipients to derive total number of disability recipients in each county
+- Selecting Counties: to compare against total recipeints and each other in total recipient %
+- Selecting states: so we can form all of our counties into correct groups
   
 - **State restriction:** group states together to remove U.S territories from total set
   
 - **Total Sum for each state:** sums total number of recipients in each state
+
+- **Linear regression and relationship:**
+- create a linear relationship with counties and total recipients
+- create a linregress statement in order to create a best of fit curve 
+- create a logfit to reduce the aomunt of difference between the large values for a more fitted curve/ graph
+
   
 - **Sort:** Sorting will create a list from the states in values of their total sum showing the highest valued state in terms of # of disability recipients
+
+- **Graphing:**
+- Total recipients vs Counties: will check total recipients in each state and the number of recipients in the county in a scatter graph with linear relationship line
+- Raw vs squared values: will show the total recipients vs counties and their raw version and the one that ran through the log 10 to find the r^2 value versions of the graph
+
+**Printing:**
+- Printing will show the results of computation 
   
 ### Eduardo: Age Distribution of Disability Compensation Recipients
 
