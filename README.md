@@ -22,7 +22,7 @@ Implementation Details (sub-task-3 and sub-task-4):
 
 **Plot:** A grouped bar graph comparing observed and expected male and female recipient counts.
 
-### Ryan: State with highest total disability compensation recipients
+### Ryan: Relationship between counties and total recipient numbers as well as the top 10 states with total recipient numbers and their county with the highest % of recipients
 
 **Question:** how stage recipient count and total recipient count play a factor in distribution of VA benefits as well as the top 10 state with % of largest county to total state recipients
 
