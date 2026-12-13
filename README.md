@@ -106,5 +106,4 @@ Conclusions(sub-task-7):
 
 Actions that need to be completed:
 
-Just have the title as a placeholder to be populated later
-
+**Ryan:** Actions that require to be allow for further understranding of relationship between my question of number of state counties and total number of recipients in each state. THe main problem with the current data set that was used to complete this task did not include the total number of population in either counties nor states. This lack in data caused the realtion with the total number of recipients and counties to be skewed as I believe the main linkage between this relation comes from population numbers in counties in general. The concluded result still did show a strong relationship of these two vairable, but i believe population data would provide a deeper reason into their relationship.
