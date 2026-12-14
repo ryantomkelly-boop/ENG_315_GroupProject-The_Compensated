@@ -101,7 +101,7 @@ Male-to-female ratio: 6.81:1
 Expected under an equal split: 3,106,213.0 in each group
 Chi-square (df = 1): 3,437,166.40
 p-value: p < 0.001
-<img width="3024" height="4032" alt="IMG_8390" src="https://github.com/user-attachments/assets/6f745ec5-6e27-4f6f-9cb0-9d6b43679725" />
+<img width="1440" height="900" alt="recipient_ratio" src="https://github.com/user-attachments/assets/aeeb5b3a-8eb5-46ee-9c70-a9a8ee8105e0" />
 
 
 
