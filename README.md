@@ -90,6 +90,20 @@ Correlation between total recipients and counties: Raw values r= 0.3698, p=2.807
 
 
 **Question #2:**
+FY 2025 VA disability compensation recipients
+Scope: counties and county equivalents in the 50 states and D.C.
+County rows with both counts reported: 2,680 of 3,144
+County rows excluded for missing counts: 464
+Male: 5,416,686 (87.19%)
+Female: 795,740 (12.81%)
+Total with a reported male or female count in included rows: 6,212,426
+Male-to-female ratio: 6.81:1
+Expected under an equal split: 3,106,213.0 in each group
+Chi-square (df = 1): 3,437,166.40
+p-value: p < 0.001
+<img width="3024" height="4032" alt="IMG_8390" src="https://github.com/user-attachments/assets/6f745ec5-6e27-4f6f-9cb0-9d6b43679725" />
+
+
 
 **Question #3:**
 Overall reported recipients: 6,331,627
@@ -108,6 +122,11 @@ Conclusions(sub-task-7):
 
 
 **Question #2:** 
+The results showed a clear difference between the number of male and female veterans receiving disability compensation. Approximately 87.19% of recipients were male, while 12.81% were female, resulting in a male-to-female ratio of 6.81:1.
+
+The chi-square goodness-of-fit test produced a p-value of less than 0.001. Since this is below the significance level of 0.05, we rejected the null hypothesis and concluded that the distribution was significantly different from an equal 50/50 distribution.
+
+Although there were significantly more male recipients than female recipients, this does not necessarily mean that male veterans are more likely to receive disability compensation. Additional information about the overall male and female veteran populations would be needed to determine this. Future analysis could also include military service history, age, and disability ratings to better understand the difference.
 
 **Question #3:** The hypothesis presented that all the groups would be roughly divided into thirds by the group who compiled the data was proven wrong with a 28.8/33.4/37.8 split of the results instead. This is also shown in the graph alongside their overall group counts.
 
