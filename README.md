@@ -118,7 +118,7 @@ Just have the title as a placeholder to be populated later
 
 Conclusions(sub-task-7):
 
-**Question #1:** The predicted result for the state with the most # of state recipients for VA disability benefits and compared to our code we got the same result. Our expected result was Texas, which had a total number of recipients of 68268. With the coded graph, we were able to see the entirety of states and their number of recipients. A clear trend can not be found between the states as to why they have that amount of recipients in each state. In order to find a relationship or trend between the recipients and states would likely be creating a ratio between recipient numbers and state total population.
+**Question #1:** We were able to find 1st that our predicted highest recipient of Texas was the same determined result. We received the same hypothesized value 682,628 recipients within said state. With the plotted log graph, we are able to see a linear regressed relationship between the two variable of counties in state and total recipients in respective state. Though there is a defined relationship, this doesn't paint the whole picture that we could see with more data. Population data plays a key role in how many recipients are within each county. This missing data is likely a deeper connection to the relationship found between the two variables.
 
 
 **Question #2:** 
@@ -132,5 +132,5 @@ Although there were significantly more male recipients than female recipients, t
 
 Actions that need to be completed:
 
-**Ryan:** Actions that require to be allow for further understranding of relationship between my question of number of state counties and total number of recipients in each state. THe main problem with the current data set that was used to complete this task did not include the total number of population in either counties nor states. This lack in data caused the realtion with the total number of recipients and counties to be skewed as I believe the main linkage between this relation comes from population numbers in counties in general. The concluded result still did show a strong relationship of these two vairable, but i believe population data would provide a deeper reason into their relationship.
+**Ryan:** Actions that require to be allow for further understanding of relationship between number of recipients in state and number of counties in said requires population data. Population data including county and state numbers would allow for a deeper understanding as to how counties and recipients truly relate to each other. By being able to see both the total population of states and their counties to their respective recipient values, we could further determine true concentration of VA users. The lack of this data does not falsify current findings, rather leaves open for more questions on how these points of data truly relate in other ways.
 
