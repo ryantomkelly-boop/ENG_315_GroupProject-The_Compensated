@@ -92,6 +92,13 @@ Correlation between total recipients and counties: Raw values r= 0.3698, p=2.807
 **Question #2:**
 
 **Question #3:**
+Overall reported recipients: 6,331,627
+Age 17-44: 1,823,031 (28.79%)
+Age 45-64: 2,112,779 (33.37%)
+Age 65+: 2,392,605 (37.79%)
+Total reported age counts: 6,328,415
+Unaccounted difference: 3,212 (statistically unimportant, .05%)
+
 
 Just have the title as a placeholder to be populated later
 
@@ -102,8 +109,9 @@ Conclusions(sub-task-7):
 
 **Question #2:** 
 
-**Question #3:** 
+**Question #3:** The hypothesis presented that all the groups would be roughly divided into thirds by the group who compiled the data was proven wrong with a 28.8/33.4/37.8 split of the results instead. This is also shown in the graph alongside their overall group counts.
 
 Actions that need to be completed:
 
 **Ryan:** Actions that require to be allow for further understranding of relationship between my question of number of state counties and total number of recipients in each state. THe main problem with the current data set that was used to complete this task did not include the total number of population in either counties nor states. This lack in data caused the realtion with the total number of recipients and counties to be skewed as I believe the main linkage between this relation comes from population numbers in counties in general. The concluded result still did show a strong relationship of these two vairable, but i believe population data would provide a deeper reason into their relationship.
+
