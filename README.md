@@ -1,6 +1,7 @@
 # ENG 315 Group Project-The Compensated (sub-task-1)
 
-**Objective and Motivation(sub-task-2):** We are analyzing the veteran’s association's (VA) total distribution of compensated funds throughout the fiscal year of 2025, excluding the 149,077 recipients who were taken off the program during that year. The motivation behind this program is to understand how VA benefits are spread throughout our country. This dataset gives us an insight into what countries receive the greatest number of benefits, what kind of recipients there are, including biological data such as age or gender, and how much certain recipients are receiving. The three questions we are asking are which state has the relationship between state recipient # and state county number with highest state total recipients and their respective largest counties, what is the ratio of male to female veteran disability compensation, and what is the distribution of compensation over age groups of 17-44, 45-64, and 65 + year old recipients?
+## Objective and Motivation(sub-task-2): 
+We are analyzing the veteran’s association's (VA) total distribution of compensated funds throughout the fiscal year of 2025, excluding the 149,077 recipients who were taken off the program during that year. The motivation behind this program is to understand how VA benefits are spread throughout our country. This dataset gives us an insight into what countries receive the greatest number of benefits, what kind of recipients there are, including biological data such as age or gender, and how much certain recipients are receiving. The three questions we are asking are which state has the relationship between state recipient # and state county number with highest state total recipients and their respective largest counties, what is the ratio of male to female veteran disability compensation, and what is the distribution of compensation over age groups of 17-44, 45-64, and 65 + year old recipients?
 
 ## Implementation Details (sub-task-3 and sub-task-4):
 
@@ -42,9 +43,9 @@
 - **Total Sum for each state:** sums total number of recipients in each state
 
 - **Linear regression and relationship:**
-- create a linear relationship with counties and total recipients
-- create a linregress statement in order to create a best of fit curve 
-- create a logfit to reduce the aomunt of difference between the large values for a more fitted curve/ graph
+ - create a linear relationship with counties and total recipients
+ - create a linregress statement in order to create a best of fit curve 
+ - create a logfit to reduce the aomunt of difference between the large values for a more fitted curve/ graph
 
   
 - **Sort:** Sorting will create a list from the states in values of their total sum showing the highest valued state in terms of # of disability recipients
@@ -77,7 +78,6 @@
 
 
 ## Results (sub-task-6)
-Answers to the Questions:
 
 **Question #1:**
 Top 10 States with most recipients: Texas 682628.0, Florida 538014.0, California  502173.0
@@ -134,6 +134,7 @@ The chi-square goodness-of-fit test produced a p-value of less than 0.001. Since
 Although there were significantly more male recipients than female recipients, this does not necessarily mean that male veterans are more likely to receive disability compensation. Additional information about the overall male and female veteran populations would be needed to determine this. Future analysis could also include military service history, age, and disability ratings to better understand the difference.
 
 **Question #3:** The hypothesis presented that all the groups would be roughly divided into thirds by the group who compiled the data was proven wrong with a 28.8/33.4/37.8 split of the results instead. This is also shown in the graph alongside their overall group counts.
+This is indicative, in retrospect, of the fact that younger people who obtain a disability grow up to be older people who still have said disability. This means that even if the disabilities impacted people of each age group equally, the older demographics include people who obtained the disability(ies) before having entered that age group, hence skewing the data in their favor.
 
 **Actions that need to be completed:**
 
