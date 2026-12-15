@@ -2,7 +2,7 @@
 
 **Objective and Motivation(sub-task-2):** We are analyzing the veteran’s association's (VA) total distribution of compensated funds throughout the fiscal year of 2025, excluding the 149,077 recipients who were taken off the program during that year. The motivation behind this program is to understand how VA benefits are spread throughout our country. This dataset gives us an insight into what countries receive the greatest number of benefits, what kind of recipients there are, including biological data such as age or gender, and how much certain recipients are receiving. The three questions we are asking are which state has the relationship between state recipient # and state county number with highest state total recipients and their respective largest counties, what is the ratio of male to female veteran disability compensation, and what is the distribution of compensation over age groups of 17-44, 45-64, and 65 + year old recipients?
 
-Implementation Details (sub-task-3 and sub-task-4):
+## Implementation Details (sub-task-3 and sub-task-4):
 
 ### Sophia: Male-to-Female Ratio of Disability Compensation Recipients
 
@@ -76,7 +76,8 @@ Implementation Details (sub-task-3 and sub-task-4):
 
 
 
-Results(sub-task-6)Answers to the Questions:
+## Results (sub-task-6)
+Answers to the Questions:
 
 **Question #1:**
 Top 10 States with most recipients: Texas 682628.0, Florida 538014.0, California  502173.0
@@ -112,11 +113,10 @@ Age 45-64: 2,112,779 (33.37%)
 Age 65+: 2,392,605 (37.79%)
 Total reported age counts: 6,328,415
 Unaccounted difference: 3,212 (statistically unimportant, .05%)
+<img width="1050" height="900" alt="recipient_ratio" src="https://github.com/ryantomkelly-boop/ENG_315_GroupProject-The_Compensated/blob/ee5c26136134cb1498442aa6ec52e1f2b149d5ad/Task%203%20Coding/task%203.png" />
 
 
-Just have the title as a placeholder to be populated later
-
-Conclusions(sub-task-7):
+## Conclusions(sub-task-7):
 
 **Question #1:** We were able to find 1st that our predicted highest recipient of Texas was the same determined result. We received the same hypothesized value 682,628 recipients within said state. With the plotted log graph, we are able to see a linear regressed relationship between the two variable of counties in state and total recipients in respective state. Though there is a defined relationship, this doesn't paint the whole picture that we could see with more data. Population data plays a key role in how many recipients are within each county. This missing data is likely a deeper connection to the relationship found between the two variables.
 
