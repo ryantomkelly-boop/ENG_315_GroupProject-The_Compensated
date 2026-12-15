@@ -83,10 +83,13 @@ Answers to the Questions:
 Top 10 States with most recipients: Texas 682628.0, Florida 538014.0, California  502173.0
 North Carolina 286763.0, Virginia 275063.0, Georgia 273766, Ohio 191332, Washington 173242, Pennsylvania 171698, Tennessee 168911 
 The state with the most US disability compensation recipients is: Texas
+
 <img width="1191" height="613" alt="image" src="https://github.com/user-attachments/assets/c59a8071-0f43-4ef5-b49c-605468ac42dc" />
 
 
+
 Correlation between total recipients and counties: Raw values r= 0.3698, p=2.80733-6, r^2 values r2 = 0.3558, p = 4.849e-6, slope=.59
+
 <img width="1297" height="591" alt="image" src="https://github.com/user-attachments/assets/af8586e3-30dd-443a-8cdd-845bb68e813a" />
 
 
@@ -102,6 +105,7 @@ Male-to-female ratio: 6.81:1
 Expected under an equal split: 3,106,213.0 in each group
 Chi-square (df = 1): 3,437,166.40
 p-value: p < 0.001
+
 <img width="1440" height="900" alt="recipient_ratio" src="https://github.com/user-attachments/assets/aeeb5b3a-8eb5-46ee-9c70-a9a8ee8105e0" />
 
 
@@ -113,6 +117,7 @@ Age 45-64: 2,112,779 (33.37%)
 Age 65+: 2,392,605 (37.79%)
 Total reported age counts: 6,328,415
 Unaccounted difference: 3,212 (statistically unimportant, .05%)
+
 <img width="1050" height="900" alt="recipient_ratio" src="https://github.com/ryantomkelly-boop/ENG_315_GroupProject-The_Compensated/blob/ee5c26136134cb1498442aa6ec52e1f2b149d5ad/Task%203%20Coding/task%203.png" />
 
 
@@ -130,7 +135,7 @@ Although there were significantly more male recipients than female recipients, t
 
 **Question #3:** The hypothesis presented that all the groups would be roughly divided into thirds by the group who compiled the data was proven wrong with a 28.8/33.4/37.8 split of the results instead. This is also shown in the graph alongside their overall group counts.
 
-Actions that need to be completed:
+**Actions that need to be completed:**
 
 **Ryan:** Actions that require to be allow for further understanding of relationship between number of recipients in state and number of counties in said requires population data. Population data including county and state numbers would allow for a deeper understanding as to how counties and recipients truly relate to each other. By being able to see both the total population of states and their counties to their respective recipient values, we could further determine true concentration of VA users. The lack of this data does not falsify current findings, rather leaves open for more questions on how these points of data truly relate in other ways.
 
